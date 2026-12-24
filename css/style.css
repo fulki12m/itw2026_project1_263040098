@@ -1,21 +1,17 @@
 :root {
   --latar: #000000;
   --kotak: #101010;
-  --teks: #f5f5f5;
-  --abu: #a1a1aa;
-  --pink: #ff7af2;
+  --teks:  #f5f5f5;
+  --abu:   #a1a1aa;
+  --pink:  #ff7af2;
   --garis: #ffffff;
 }
 
-
-/* 2. PENGATURAN DASAR
 bintang tu semua elemen: padding & border dihitung ke dalam lebar elemen */
 * {
   box-sizing: border-box;
 }
 
-/* Scroll halus saat klik menu (#about, #skills, dst).
-   scroll-padding-top = jarak supaya judul tidak tertutup navbar */
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 90px;
